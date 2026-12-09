@@ -17,6 +17,7 @@
 	<description>Projectory - Project Management Tool</description>
 	<properties>
 		<java.version>11</java.version>
+		<postgresql.version>42.7.15</postgresql.version>
 	</properties>
 	<dependencies>
 		<dependency>
