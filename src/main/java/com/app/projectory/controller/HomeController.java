@@ -38,7 +38,7 @@ public class HomeController {
     else {
       List<BlogPeekViewListDto> mostRatedBlogPeekViewList = blogRepo.findLatestBlogsPeekView(3);
       model.addAttribute("MostRatedBlogPeekViewList", mostRatedBlogPeekViewList);
-      return "/home/landingPage";
+      return "home/landingPage";
     }
   }
 
